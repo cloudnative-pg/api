@@ -2,8 +2,8 @@ github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAw
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/cloudnative-pg/barman-cloud v0.7.0 h1:F6U2qNzucaHss4pZbznOZ1ZdVVubRgpCI0iEcuO3IK4=
 github.com/cloudnative-pg/barman-cloud v0.7.0/go.mod h1:PVldcjsh/1VCS18Ka7w0dqXEx6tAyXzW+BnuvYLaulY=
-github.com/cloudnative-pg/machinery v0.7.0 h1:jj7f+yHnj232Qs6MdO/SFLPsecB8DRi/t6hF7ZASXOk=
-github.com/cloudnative-pg/machinery v0.7.0/go.mod h1:Vg9aWuAY9uu2hbst7yJ2YjBO4Xurw31oIwU7qHo32bI=
+github.com/cloudnative-pg/machinery v0.7.1-0.20261201083059-593b7efda601 h1:SStsv1ZR7VBVUkn/cwZX/jDpcFvCuwHx8TwK4EjFLtk=
+github.com/cloudnative-pg/machinery v0.7.1-0.20261201083059-593b7efda601/go.mod h1:4oKdrhmnPAh2UBAgy4nUDXtWGLD0uAp3xcJ8uEn8wIE=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1VwoXQT9A3Wy9MM3WgvqSxFWenqJduM=
