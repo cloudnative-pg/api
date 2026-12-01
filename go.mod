@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/cloudnative-pg/barman-cloud v0.7.0
-	github.com/cloudnative-pg/machinery v0.7.1-0.20261201083059-593b7efda601
+	github.com/cloudnative-pg/machinery v0.7.1
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.95.2
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
